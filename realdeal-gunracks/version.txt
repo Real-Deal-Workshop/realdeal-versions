@@ -1,4 +1,6 @@
-1.0.0
-First release.
+1.0.2
+Carcano without a scope no longer shows one on a rack. New Config.Payout.seller: pay the staff member who hung the gun.
 1.0.1
 Removed the Long Counter Case: its glass shows frosted indoors.
+1.0.0
+First release.
