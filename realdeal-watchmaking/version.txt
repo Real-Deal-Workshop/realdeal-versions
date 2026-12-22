@@ -1,3 +1,5 @@
+1.1.0
+Addition: 3 new dials and 3 new hand sets (343 combinations), benches ready in 6 towns with their own job storage, new bench look. Copy the new rows of Config.Benches, Config.Backgrounds, Config.HandSets and the Config.Storage block into your config.lua (see README, Updates).
 1.0.1
 Addition: show nearby players your watch, change distance or turn off and on in config.
 1.0.0
