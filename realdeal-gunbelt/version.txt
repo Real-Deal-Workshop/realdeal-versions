@@ -1,0 +1,2 @@
+1.0.0
+First release: a gun belt that shows and hands over your ammo, an ammo display in three looks, color changer, RSG + VORP + your own framework.
