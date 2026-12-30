@@ -1,3 +1,5 @@
+1.1.1
+Giving ammo to another player works again: it leaves your belt and goes to theirs.
 1.1.0
 The game's weapon wheel in color: 99 weapon pictures and 35 ammo symbols.
 1.0.1
